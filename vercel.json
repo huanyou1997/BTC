@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "https://api.bybit.com/$1" },
+    { "source": "/mirror/(.*)", "destination": "https://api.bytick.com/$1" },
+    { "source": "/binance/(.*)", "destination": "https://fapi.binance.com/$1" }
+  ]
+}
